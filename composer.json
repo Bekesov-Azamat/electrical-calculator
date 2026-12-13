@@ -1,0 +1,21 @@
+{
+    "name": "bekesov-azamat/electrical-calculator",
+    "description": "A lightweight PHP library for electrical calculations.",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "BekesovAzamat\\ElectricalCalculator\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Azamat Bekesov",
+            "email": "azamat2001moldir@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "php": "^8.2"
+    }
+}
